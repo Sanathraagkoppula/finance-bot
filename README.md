@@ -1,4 +1,4 @@
-# 💰 Sangeeth Finance Bot
+# 💰 Finance Bot
 
 A Telegram finance tracker powered by **Gemini 2.0 Flash** (free) + **Python**.  
 Tracks spending, savings, income, and budget limits — 100% free to run.
